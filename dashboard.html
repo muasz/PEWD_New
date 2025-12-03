@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistem Reservasi Ruangan</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-container">
+                <i class="bi bi-building"></i>
+                <div class="logo-text">
+                    <h4>Room Booking</h4>
+                    <span>Management System</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul class="nav-list">
+                <li>
+                    <a href="dashboard.html" class="active">
+                        <i class="bi bi-speedometer2"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="data-ruangan.html">
+                        <i class="bi bi-door-open"></i>
+                        <span>Data Ruangan</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="inventaris.html">
+                        <i class="bi bi-box-seam"></i>
+                        <span>Inventaris</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="jadwal.html">
+                        <i class="bi bi-calendar-check"></i>
+                        <span>Jadwal</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="profil.html">
+                        <i class="bi bi-person-circle"></i>
+                        <span>Profil</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <a href="#" class="logout-btn">
+                    <i class="bi bi-box-arrow-right"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="page-header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="page-title">
+                    <h1>Dashboard</h1>
+                    <p>Selamat datang di sistem reservasi ruangan</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="notification-btn">
+                    <i class="bi bi-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <span>DZ</span>
+                    </div>
+                    <div class="user-info">
+                        <h5>Dzaky</h5>
+                        <span>Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Stats Cards -->
+        <section class="stats-grid">
+            <div class="stat-card blue">
+                <div class="stat-icon">
+                    <i class="bi bi-door-open"></i>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-number" data-target="5">0</h3>
+                    <p class="stat-label">Total Ruangan</p>
+                    <div class="stat-trend">
+                        <i class="bi bi-arrow-up"></i>
+                        <span>12% dari bulan lalu</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card green">
+                <div class="stat-icon">
+                    <i class="bi bi-calendar-check"></i>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-number" data-target="2">0</h3>
+                    <p class="stat-label">Reservasi Hari Ini</p>
+                    <div class="stat-trend">
+                        <i class="bi bi-arrow-up"></i>
+                        <span>8% dari kemarin</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card purple">
+                <div class="stat-icon">
+                    <i class="bi bi-hourglass-split"></i>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-number" data-target="1">0</h3>
+                    <p class="stat-label">Menunggu Persetujuan</p>
+                    <div class="stat-trend warning">
+                        <i class="bi bi-exclamation-circle"></i>
+                        <span>Perlu ditinjau</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card orange">
+                <div class="stat-icon">
+                    <i class="bi bi-box-seam"></i>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-number" data-target="48">0</h3>
+                    <p class="stat-label">Total Inventaris</p>
+                    <div class="stat-trend">
+                        <i class="bi bi-arrow-up"></i>
+                        <span>5% dari bulan lalu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+            <!-- Recent Bookings -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h3>
+                        <i class="bi bi-clock-history"></i>
+                        Jadwal Terbaru
+                    </h3>
+                    <a href="jadwal.html" class="view-all">Lihat Semua <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="card-body">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Rapat Tim Marketing</h4>
+                                    <span class="badge badge-pending">Pending</span>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span><i class="bi bi-door-open"></i> Ruang Meeting A</span>
+                                    <span><i class="bi bi-clock"></i> 09:00 - 11:00</span>
+                                    <span><i class="bi bi-calendar3"></i> 3 Desember 2025</span>
+                                </div>
+                                <p class="timeline-desc">Diskusi strategi marketing Q1 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Workshop Frontend</h4>
+                                    <span class="badge badge-approved">Disetujui</span>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span><i class="bi bi-door-open"></i> Lab Komputer 1</span>
+                                    <span><i class="bi bi-clock"></i> 13:00 - 15:00</span>
+                                    <span><i class="bi bi-calendar3"></i> 3 Desember 2025</span>
+                                </div>
+                                <p class="timeline-desc">Pelatihan React & Next.js untuk developer</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Presentasi Client</h4>
+                                    <span class="badge badge-approved">Disetujui</span>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span><i class="bi bi-door-open"></i> Ruang Meeting B</span>
+                                    <span><i class="bi bi-clock"></i> 15:30 - 17:00</span>
+                                    <span><i class="bi bi-calendar3"></i> 4 Desember 2025</span>
+                                </div>
+                                <p class="timeline-desc">Demo produk untuk klien baru</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room Status -->
+            <div class="content-card">
+                <div class="card-header">
+                    <h3>
+                        <i class="bi bi-door-closed"></i>
+                        Status Ruangan
+                    </h3>
+                    <a href="data-ruangan.html" class="view-all">Lihat Semua <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="card-body">
+                    <div class="room-list">
+                        <div class="room-item available">
+                            <div class="room-icon">
+                                <i class="bi bi-door-open"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Ruang Meeting A</h4>
+                                <p>Kapasitas: 20 orang</p>
+                                <span class="room-status">Tersedia</span>
+                            </div>
+                            <button class="btn-book">Booking</button>
+                        </div>
+
+                        <div class="room-item occupied">
+                            <div class="room-icon">
+                                <i class="bi bi-door-closed"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Lab Komputer 1</h4>
+                                <p>Kapasitas: 30 orang</p>
+                                <span class="room-status">Sedang Digunakan</span>
+                            </div>
+                            <button class="btn-book" disabled>Terisi</button>
+                        </div>
+
+                        <div class="room-item available">
+                            <div class="room-icon">
+                                <i class="bi bi-door-open"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Ruang Meeting B</h4>
+                                <p>Kapasitas: 15 orang</p>
+                                <span class="room-status">Tersedia</span>
+                            </div>
+                            <button class="btn-book">Booking</button>
+                        </div>
+
+                        <div class="room-item maintenance">
+                            <div class="room-icon">
+                                <i class="bi bi-tools"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Auditorium</h4>
+                                <p>Kapasitas: 100 orang</p>
+                                <span class="room-status">Maintenance</span>
+                            </div>
+                            <button class="btn-book" disabled>Maintenance</button>
+                        </div>
+
+                        <div class="room-item available">
+                            <div class="room-icon">
+                                <i class="bi bi-door-open"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Ruang Kelas A</h4>
+                                <p>Kapasitas: 40 orang</p>
+                                <span class="room-status">Tersedia</span>
+                            </div>
+                            <button class="btn-book">Booking</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

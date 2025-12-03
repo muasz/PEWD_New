@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking System - Reservasi Ruangan Online</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/public.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="bi bi-building"></i>
+                <span>Room Booking</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#rooms">Ruangan</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn-login">Login</a>
+                <a href="register.html" class="btn-register">Daftar</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">
+                        <i class="bi bi-stars"></i>
+                        Sistem Terpercaya
+                    </span>
+                    <h1>Reservasi Ruangan Jadi Lebih Mudah</h1>
+                    <p>Platform booking ruangan online yang memudahkan Anda untuk memesan ruang meeting, kelas, atau acara dengan cepat dan efisien.</p>
+                    <div class="hero-buttons">
+                        <a href="register.html" class="btn-primary">
+                            Mulai Sekarang
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="#rooms" class="btn-secondary">
+                            <i class="bi bi-play-circle"></i>
+                            Lihat Ruangan
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="50">0</h3>
+                            <p>Ruangan Tersedia</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="1200">0</h3>
+                            <p>Pengguna Aktif</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="5000">0</h3>
+                            <p>Booking Sukses</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-card">
+                        <div class="card-header">
+                            <div class="card-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="booking-preview">
+                                <div class="preview-header">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <h4>Booking Terbaru</h4>
+                                </div>
+                                <div class="preview-item">
+                                    <div class="preview-icon blue">
+                                        <i class="bi bi-door-open"></i>
+                                    </div>
+                                    <div class="preview-info">
+                                        <h5>Meeting Room A</h5>
+                                        <p>09:00 - 11:00</p>
+                                    </div>
+                                    <span class="preview-badge">Confirmed</span>
+                                </div>
+                                <div class="preview-item">
+                                    <div class="preview-icon green">
+                                        <i class="bi bi-person-workspace"></i>
+                                    </div>
+                                    <div class="preview-info">
+                                        <h5>Training Room</h5>
+                                        <p>13:00 - 15:00</p>
+                                    </div>
+                                    <span class="preview-badge">Pending</span>
+                                </div>
+                                <div class="preview-item">
+                                    <div class="preview-icon purple">
+                                        <i class="bi bi-people"></i>
+                                    </div>
+                                    <div class="preview-info">
+                                        <h5>Conference Hall</h5>
+                                        <p>15:30 - 17:00</p>
+                                    </div>
+                                    <span class="preview-badge">Confirmed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Keunggulan Kami</span>
+                <h2>Fitur Lengkap untuk Kemudahan Anda</h2>
+                <p>Sistem booking ruangan dengan berbagai fitur canggih yang memudahkan proses reservasi</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <h3>Booking Cepat</h3>
+                    <p>Proses reservasi hanya dalam hitungan detik dengan sistem yang responsif dan mudah digunakan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon green">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+                    <h3>Jadwal Real-time</h3>
+                    <p>Lihat ketersediaan ruangan secara langsung dan hindari bentrok jadwal</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <i class="bi bi-bell"></i>
+                    </div>
+                    <h3>Notifikasi Otomatis</h3>
+                    <p>Dapatkan reminder dan update status booking langsung ke email Anda</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon orange">
+                        <i class="bi bi-graph-up"></i>
+                    </div>
+                    <h3>Laporan Lengkap</h3>
+                    <p>Pantau riwayat booking dan analisis penggunaan ruangan dengan mudah</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon red">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <h3>Keamanan Terjamin</h3>
+                    <p>Data Anda dilindungi dengan enkripsi dan sistem keamanan berlapis</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon teal">
+                        <i class="bi bi-headset"></i>
+                    </div>
+                    <h3>Support 24/7</h3>
+                    <p>Tim support kami siap membantu Anda kapan saja jika ada kendala</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pilihan Ruangan</span>
+                <h2>Berbagai Ruangan Sesuai Kebutuhan</h2>
+                <p>Pilih ruangan yang tepat untuk meeting, training, atau acara Anda</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="room-badge available">Tersedia</div>
+                        <div class="room-img-placeholder blue">
+                            <i class="bi bi-door-open"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Meeting Room A</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 20 Orang</span>
+                            <span><i class="bi bi-tv"></i> Proyektor</span>
+                            <span><i class="bi bi-wifi"></i> WiFi</span>
+                        </div>
+                        <p>Ruang meeting nyaman dengan fasilitas lengkap untuk presentasi dan diskusi tim</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 150.000<small>/jam</small></span>
+                            </div>
+                            <a href="booking.html?room=meeting-a" class="btn-book">
+                                Booking Sekarang
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card featured">
+                    <div class="featured-badge">
+                        <i class="bi bi-star-fill"></i>
+                        Popular
+                    </div>
+                    <div class="room-image">
+                        <div class="room-badge available">Tersedia</div>
+                        <div class="room-img-placeholder green">
+                            <i class="bi bi-person-workspace"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Training Room</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 30 Orang</span>
+                            <span><i class="bi bi-pc-display"></i> 30 PC</span>
+                            <span><i class="bi bi-wifi"></i> WiFi</span>
+                        </div>
+                        <p>Ruang pelatihan dengan komputer lengkap, ideal untuk workshop dan training</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 300.000<small>/jam</small></span>
+                            </div>
+                            <a href="booking.html?room=training" class="btn-book">
+                                Booking Sekarang
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="room-badge occupied">Terisi</div>
+                        <div class="room-img-placeholder purple">
+                            <i class="bi bi-people"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Conference Hall</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 100 Orang</span>
+                            <span><i class="bi bi-mic"></i> Sound System</span>
+                            <span><i class="bi bi-camera-video"></i> Video</span>
+                        </div>
+                        <p>Aula besar untuk seminar, konferensi, dan acara dengan kapasitas hingga 100 orang</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 500.000<small>/jam</small></span>
+                            </div>
+                            <a href="booking.html?room=conference" class="btn-book disabled">
+                                Sedang Digunakan
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="room-badge available">Tersedia</div>
+                        <div class="room-img-placeholder orange">
+                            <i class="bi bi-easel"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Creative Studio</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 15 Orang</span>
+                            <span><i class="bi bi-palette"></i> Whiteboard</span>
+                            <span><i class="bi bi-wifi"></i> WiFi</span>
+                        </div>
+                        <p>Ruang kreatif untuk brainstorming dan diskusi informal dengan suasana nyaman</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 120.000<small>/jam</small></span>
+                            </div>
+                            <a href="booking.html?room=studio" class="btn-book">
+                                Booking Sekarang
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="room-badge available">Tersedia</div>
+                        <div class="room-img-placeholder teal">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Classroom A</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 40 Orang</span>
+                            <span><i class="bi bi-tv"></i> Proyektor</span>
+                            <span><i class="bi bi-wifi"></i> WiFi</span>
+                        </div>
+                        <p>Ruang kelas dengan kapasitas besar, cocok untuk pelatihan dan pembelajaran</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 200.000<small>/jam</small></span>
+                            </div>
+                            <a href="booking.html?room=classroom-a" class="btn-book">
+                                Booking Sekarang
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="room-badge maintenance">Maintenance</div>
+                        <div class="room-img-placeholder red">
+                            <i class="bi bi-megaphone"></i>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Auditorium</h3>
+                        <div class="room-specs">
+                            <span><i class="bi bi-people"></i> 200 Orang</span>
+                            <span><i class="bi bi-mic"></i> Sound System</span>
+                            <span><i class="bi bi-camera-video"></i> Recording</span>
+                        </div>
+                        <p>Auditorium megah untuk acara besar, seminar nasional, dan pertunjukan</p>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="label">Mulai dari</span>
+                                <span class="price">Rp 1.000.000<small>/jam</small></span>
+                            </div>
+                            <a href="#" class="btn-book disabled">
+                                Dalam Perbaikan
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rooms-footer">
+                <a href="all-rooms.html" class="btn-view-all">
+                    Lihat Semua Ruangan
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <div class="about-floating-card card-1">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <div>
+                                <h4>5000+</h4>
+                                <p>Booking Sukses</p>
+                            </div>
+                        </div>
+                        <div class="about-floating-card card-2">
+                            <i class="bi bi-star-fill"></i>
+                            <div>
+                                <h4>4.9/5</h4>
+                                <p>Rating Pengguna</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2>Platform Booking Ruangan Terpercaya</h2>
+                    <p class="about-text">Room Booking System adalah solusi modern untuk mengelola dan memesan ruangan dengan mudah. Kami hadir untuk membantu institusi, perusahaan, dan organisasi dalam mengoptimalkan penggunaan ruang mereka.</p>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="feature-check">
+                                <i class="bi bi-check-circle-fill"></i>
+                            </div>
+                            <div>
+                                <h4>Mudah Digunakan</h4>
+                                <p>Interface intuitif yang memudahkan siapa saja untuk melakukan booking</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="feature-check">
+                                <i class="bi bi-check-circle-fill"></i>
+                            </div>
+                            <div>
+                                <h4>Hemat Waktu</h4>
+                                <p>Proses booking otomatis menghemat waktu administrasi hingga 70%</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="feature-check">
+                                <i class="bi bi-check-circle-fill"></i>
+                            </div>
+                            <div>
+                                <h4>Data Terpusat</h4>
+                                <p>Semua informasi booking tersimpan dalam satu sistem terintegrasi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="register.html" class="btn-primary">
+                        Mulai Gratis Sekarang
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Hubungi Kami</span>
+                <h2>Punya Pertanyaan? Hubungi Kami</h2>
+                <p>Tim kami siap membantu Anda dengan pertanyaan atau masalah apapun</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon blue">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h4>Alamat</h4>
+                        <p>Jl. Pendidikan No. 123<br>Jakarta Selatan, 12345</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon green">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <h4>Telepon</h4>
+                        <p>+62 21 1234 5678<br>+62 812 3456 7890</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon purple">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>info@roombooking.com<br>support@roombooking.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon orange">
+                            <i class="bi bi-clock"></i>
+                        </div>
+                        <h4>Jam Operasional</h4>
+                        <p>Senin - Jumat: 08:00 - 17:00<br>Sabtu: 09:00 - 14:00</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" placeholder="Topik pertanyaan Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            Kirim Pesan
+                            <i class="bi bi-send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="bi bi-building"></i>
+                        <span>Room Booking</span>
+                    </div>
+                    <p>Platform booking ruangan terpercaya untuk memudahkan proses reservasi ruangan Anda.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#features">Fitur</a></li>
+                        <li><a href="#rooms">Ruangan</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#">Booking Online</a></li>
+                        <li><a href="#">Manajemen Ruangan</a></li>
+                        <li><a href="#">Laporan & Analitik</a></li>
+                        <li><a href="#">Support 24/7</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Dapatkan update terbaru dan penawaran spesial</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Anda" required>
+                        <button type="submit">
+                            <i class="bi bi-send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Room Booking System. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="assets/js/public.js"></script>
+</body>
+</html>
